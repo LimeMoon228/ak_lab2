@@ -1,0 +1,5 @@
+# ninja log v5
+0	481	1759924742173901186	CMakeFiles/calculator.dir/src/calculator.cpp.o	513253b95e62a190
+481	500	1759924742193901182	/home/limemoon/ak2-lab2/lib/libcalculator.a	71734fdd9d0346db
+1	507	1759924742197901182	CMakeFiles/calculator_app.dir/src/main.cpp.o	701f9ac92f9e9852
+507	806	1759924742497901131	/home/limemoon/ak2-lab2/compile/calculator_app	89029358299d1845

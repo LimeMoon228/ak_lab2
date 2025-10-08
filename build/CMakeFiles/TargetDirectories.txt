@@ -1,0 +1,4 @@
+/home/limemoon/ak2-lab2/build/CMakeFiles/calculator.dir
+/home/limemoon/ak2-lab2/build/CMakeFiles/calculator_app.dir
+/home/limemoon/ak2-lab2/build/CMakeFiles/edit_cache.dir
+/home/limemoon/ak2-lab2/build/CMakeFiles/rebuild_cache.dir
